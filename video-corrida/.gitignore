@@ -1,0 +1,9 @@
+.hyperframes/
+.mix/
+renders/
+node_modules/
+assets/voice/
+assets/vozes.wav
+assets/trilha.wav
+assets/img/
+assets/sfx/*.mp3

@@ -1,0 +1,35 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #c16-h { top: 90px; font-size: 96px; }
+    #c16-list { position: absolute; left: 230px; top: 220px; width: 1460px; }
+    .c16-r { position: relative; padding-left: 58px; margin-bottom: 18px; font: 500 29px/1.32 Nunito, sans-serif; color: #EADCC4; }
+    .c16-r b { font-weight: 800; color: #F7EEDC; }
+    .c16-r i { color: #CDB898; }
+    .c16-r::before { content: attr(data-n); position: absolute; left: 0; top: 0; font: 400 40px/1.05 "League Gothic", sans-serif; color: var(--sun); }
+    #c16-cred { top: 850px; font: 700 28px/1.5 Nunito, sans-serif; color: #CDB898; }
+  </style>
+  <div id="root" data-composition-id="c16" data-width="1920" data-height="1080">
+    <div class="plate" id="c16-pl"><img src="assets/plates/amanhecer_fundo.jpg" alt="" style="width:100%;height:100%" /></div>
+    <div class="dark" style="background:rgba(14,7,3,0.55)"></div>
+    <div class="disp c" id="c16-h">Fontes</div>
+    <div id="c16-list" data-hold>
+      <div class="c16-r" data-n="01"><b>BRAMBLE, D. M.; LIEBERMAN, D. E.</b> Endurance running and the evolution of Homo. Nature, v. 432, p. 345-352, 2004.</div>
+      <div class="c16-r" data-n="02"><b>LIEBENBERG, L.</b> Persistence hunting by modern hunter-gatherers. Current Anthropology, v. 47, n. 6, p. 1017-1026, 2006.</div>
+      <div class="c16-r" data-n="03"><b>NELSON, D. L.; COX, M. M.</b> Princípios de Bioquímica de Lehninger. 7. ed. Porto Alegre: Artmed, 2019. <i>(oxidação de ácidos graxos)</i></div>
+      <div class="c16-r" data-n="04"><b>HOLLOSZY, J. O.; COYLE, E. F.</b> Adaptations of skeletal muscle to endurance exercise and their metabolic consequences. J. Appl. Physiol., v. 56, n. 4, p. 831-838, 1984.</div>
+      <div class="c16-r" data-n="05"><b>Para ir além:</b> McDOUGALL, C. <i>Born to Run</i> (livro, 2009), sobre corredores de longa distância e a hipótese da corrida de resistência.</div>
+    </div>
+    <div class="c" id="c16-cred" style="position:absolute">Apresentação discente · Bioquímica · UFTM · Profa. Vera<br>Ilustrações geradas com IA (Magnific) · Efeitos sonoros: Epidemic Sound · Vozes sintéticas</div>
+  </div>
+  <script>
+    /*@T*/const T = {}; const D = 11;/*@T-end*/
+    const tl = gsap.timeline({ paused: true });
+    tl.fromTo("#c16-h", { opacity: 0, filter: "blur(10px)" }, { opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 0.3);
+    tl.fromTo(".c16-r", { opacity: 0, x: -24 }, { opacity: 1, x: 0, duration: 0.5, ease: "power3.out", stagger: 0.2 }, 0.6);
+    tl.fromTo("#c16-cred", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 1.8);
+    tl.fromTo("#c16-pl", { scale: 1.0 }, { scale: 1.05, duration: D, ease: "none" }, 0);
+    tl.to(["#c16-h", "#c16-list", "#c16-cred"], { opacity: 0, duration: 0.8, ease: "power2.in" }, D - 0.9);
+    window.__timelines["c16"] = tl;
+  </script>
+</template>

@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #c02-g { top: 330px; font-size: 300px; color: var(--sun); }
+    #c02-t1 { top: 300px; font-size: 230px; letter-spacing: 0.04em; }
+    #c02-t2 { top: 560px; }
+  </style>
+  <div id="root" data-composition-id="c02" data-width="1920" data-height="1080">
+    <div class="plate" id="c02-pl"><img src="assets/plates/pegadas.jpg" alt="" /></div>
+    <div class="dark" id="c02-dk"></div>
+    <div class="shade"></div>
+    <div class="kick" id="c02-k" style="left:120px;top:120px">spoiler</div>
+    <div class="disp" id="c02-s" style="left:114px;top:160px;font-size:130px">O caçador</div>
+    <div class="disp c" id="c02-g">A gordura.</div>
+    <div class="disp c" id="c02-t1">Nascidos para correr</div>
+    <div class="kick c" id="c02-t2">a bioquímica da corrida de longa distância</div>
+    <div class="full" id="c02-veil" style="background:#140A04"></div>
+  </div>
+  <script>
+    /*@T*/const T = {"c02a":[0.3,6.085,"Spoiler: o caçador. E o segredo dessa vitória está escondido numa coisa que muita gente quer perder..."],"c02b":[6.935,7.866,"A gordura."]}; const D = 10.466;/*@T-end*/
+    const tl = gsap.timeline({ paused: true });
+    const { K, E, IN, OUT, CAM } = KIT.make(tl, T);
+    gsap.set(["#c02-k", "#c02-s", "#c02-g", "#c02-t1", "#c02-t2"], { opacity: 0 });
+    tl.fromTo("#c02-veil", { opacity: 1 }, { opacity: 0, duration: 0.5, ease: "power2.out" }, 0);
+    CAM("#c02-pl", 0, D, { scale: 1.0, x: 0, y: 0 }, { scale: 1.2, x: 120, y: 60 });
+    tl.fromTo("#c02-dk", { opacity: 0 }, { opacity: 0.25, duration: 4, ease: "none" }, 1.5);
+    IN("#c02-k", K("c02a", "Spoiler") , 0.3);
+    IN("#c02-s", K("c02a", "caçador") - 0.1, 0.35);
+    OUT(["#c02-k", "#c02-s"], K("c02a", "segredo") - 0.1, 0.3);
+    // a revelação
+    const tg = T.c02b[0];
+    tl.fromTo("#c02-g", { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.3, ease: "expo.out", immediateRender: false }, tg - 0.05);
+    OUT("#c02-g", E("c02b") + 0.25, 0.2, { scale: 0.92 });
+    const tt = E("c02b") + 0.55;
+    tl.to("#c02-dk", { opacity: 0.62, duration: 0.25 }, tt - 0.1);
+    tl.fromTo("#c02-t1", { opacity: 0, scale: 1.18 }, { opacity: 1, scale: 1, duration: 0.45, ease: "expo.out", immediateRender: false }, tt);
+    IN("#c02-t2", tt + 0.3, 0.45);
+    tl.to("#c02-veil", { opacity: 1, duration: 0.35, ease: "power2.in" }, D - 0.38);
+    window.__timelines["c02"] = tl;
+  </script>
+</template>

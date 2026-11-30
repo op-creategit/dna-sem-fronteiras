@@ -1,0 +1,53 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #c03-fuel { position: absolute; left: 1160px; top: 250px; width: 620px; }
+    #c03-fuel .lbl { position: relative; }
+    #c03-tank { position: relative; margin-top: 18px; width: 560px; height: 46px; border: 4px solid var(--ink); background: rgba(28,14,6,0.6); }
+    #c03-tank i { position: absolute; left: 4px; top: 4px; bottom: 4px; width: 544px; background: var(--sun); transform-origin: 0 50%; }
+    #c03-thermo { position: absolute; left: 1620px; top: 420px; width: 120px; height: 360px; }
+  </style>
+  <div id="root" data-composition-id="c03" data-width="1920" data-height="1080">
+    <div class="full" id="c03-w1"><div class="plate" id="c03-pl1"><img src="assets/plates/tamu.jpg" alt="" /></div></div>
+    <div class="full" id="c03-w2"><div class="plate" id="c03-pl2"><img src="assets/plates/antilope.jpg" alt="" /></div></div>
+    <div class="shade"></div>
+    <div class="tag" id="c03-n1" style="left:1160px;top:200px"><b>Tamu</b><span>Homo erectus · cerca de 2 milhões de anos</span></div>
+    <div class="tag" id="c03-n2" style="left:1160px;top:380px;max-width:640px;white-space:normal"><b>Caça de persistência</b><span>correr atrás da presa até ela não aguentar mais</span></div>
+    <div id="c03-fuel">
+      <div class="lbl">Açúcar queimado sem oxigênio<small>energia rápida</small></div>
+      <div id="c03-tank"><i id="c03-fill"></i></div>
+    </div>
+    <svg id="c03-thermo" viewBox="0 0 120 360" data-layout-ignore>
+      <rect x="40" y="10" width="40" height="270" rx="20" fill="rgba(28,14,6,0.7)" stroke="#F7EEDC" stroke-width="5" />
+      <rect id="c03-merc" x="50" y="40" width="20" height="240" rx="10" fill="#FF5A3C" />
+      <circle cx="60" cy="300" r="42" fill="#FF5A3C" stroke="#F7EEDC" stroke-width="5" />
+    </svg>
+    <div class="lbl" id="c03-quente" style="left:1430px;top:800px;color:#FFB199">esquenta o corpo</div>
+    <div class="full" id="c03-veil" style="background:#140A04"></div>
+  </div>
+  <script>
+    /*@T*/const T = {"c03a":[0.6,4.143,"Eu não preciso ser mais rápido. Só preciso não parar.",[0.06,1,1,1,1,1,1,1,1,0.64,0.32,0.48,0.73,0.89,0.65,0.64,0.72,0.74,0.59,0.74,0.79,0.88,0.7,0.6,0.85,0.76,0.58,0.7,0.71,0.92,0.6,0.51,0.68,1,1,0.96,0.92,0.92,0.85,0.92,0.69,0.81,0.41,0.31,0.34,0.78,0.8,0.69,0.36,0.06,0.02,0.57,0.71,0.28,0.22,0.57,0.64,0.22,0.09,0.15,0.12,0.08,0.24,0.52,0.75,0.63,1,1,0.42,0.09,0.18,0.69,1,0.9,0.64,0.62,0.68,0.58,0.68,0.7,0.88,0.82,0.55,0.79,0.97,0.84,0.96,0.94,0.93,0.91,0.82,0.48,0.1,0.82,1,0.88,0.6,0.65,0.67,0.53,0.39,0.33,0.24,0.19,0.16,0.11,0.09]],"c03b":[4.793,12.448,"Esse é Tamu, um Homo erectus. Muitos cientistas acreditam que nossos ancestrais caçavam assim: na caça de persistência."],"c03c":[12.798,18.727,"O antílope dispara. Seus músculos queimam açúcar a toda velocidade, sem esperar o oxigênio."],"c03d":[19.077,22.559,"É energia rápida. Mas acaba rápido, e esquenta o corpo."]}; const D = 23.259;/*@T-end*/
+    const tl = gsap.timeline({ paused: true });
+    const { K, E, IN, OUT, CAM } = KIT.make(tl, T);
+    gsap.set(["#c03-w2", "#c03-n1", "#c03-n2", "#c03-fuel", "#c03-thermo", "#c03-quente"], { opacity: 0 });
+    tl.fromTo("#c03-veil", { opacity: 1 }, { opacity: 0, duration: 0.6, ease: "power2.out" }, 0);
+    // Tamu de perto, abrindo para o plano
+    CAM("#c03-pl1", 0, 12.8, { scale: 1.7, x: -180, y: 380 }, { scale: 1.12, x: -120, y: 60 });
+    IN("#c03-n1", K("c03b", "Tamu") - 0.1, 0.4, { x: -20 }, { x: 0 });
+    IN("#c03-n2", K("c03b", "caça") - 0.4, 0.4, { x: -20 }, { x: 0 });
+    // o antílope: açúcar sem oxigênio
+    const ta = T.c03c[0] - 0.15;
+    tl.fromTo("#c03-w2", { opacity: 1, x: -1920 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out", immediateRender: false }, ta);
+    OUT(["#c03-n1", "#c03-n2"], ta + 0.45, 0.2);
+    CAM("#c03-pl2", ta, D - ta, { scale: 1.35, x: 380, y: 40 }, { scale: 1.2, x: 300, y: 20 });
+    IN("#c03-fuel", K("c03c", "açúcar") - 0.1, 0.4);
+    tl.fromTo("#c03-fill", { scaleX: 0 }, { scaleX: 1, duration: 0.7, ease: "power3.out", immediateRender: false }, K("c03c", "velocidade") - 0.3);
+    // ... mas acaba rápido e esquenta
+    tl.to("#c03-fill", { scaleX: 0.06, duration: 1.4, ease: "power2.in" }, K("c03d", "acaba"));
+    tl.to("#c03-fill", { backgroundColor: "#FF5A3C", duration: 0.8 }, K("c03d", "acaba") + 0.6);
+    IN("#c03-thermo", K("c03d", "esquenta") - 0.5, 0.3);
+    tl.fromTo("#c03-merc", { scaleY: 0.15, transformOrigin: "50% 100%" }, { scaleY: 1, duration: 1.4, ease: "power2.out", immediateRender: false }, K("c03d", "esquenta") - 0.3);
+    IN("#c03-quente", K("c03d", "esquenta"), 0.35);
+    window.__timelines["c03"] = tl;
+  </script>
+</template>

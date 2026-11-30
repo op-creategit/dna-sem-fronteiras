@@ -1,0 +1,51 @@
+/* Nascidos para correr: ilustração pintada (graphic novel) + tipografia de documentário */
+:root {
+  --color-ink: #F7EEDC;
+  --color-accent: #F2A33A;
+  --font-display: "League Gothic";
+  --umber: #2A170B;
+  --ink: var(--color-ink);
+  --sun: var(--color-accent);
+  --mito: #FF8A3D;
+  --tato: #F6C445;
+  --tamu: #F2A33A;
+  --nadh: #6FC3FF;
+  --fadh: #C9A2FF;
+  --atp: #8FE3A0;
+  --heat: #FF5A3C;
+  --cool: #9CC8E8;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: #140A04; }
+#root { font-family: Nunito, sans-serif; color: var(--ink); }
+
+.full { position: absolute; inset: 0; }
+.abs { position: absolute; }
+/* ilustrações têm 10% de folga para a câmera andar sem mostrar borda */
+.plate { position: absolute; left: -96px; top: -54px; width: 2112px; height: 1188px; }
+.plate img { width: 100%; height: 100%; display: block; }
+.shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20,10,4,0) 55%, rgba(20,10,4,0.55) 100%); }
+.dark { position: absolute; inset: 0; background: rgba(14,7,3,0.45); }
+
+/* tipografia */
+.disp { position: absolute; font-family: var(--font-display), "League Gothic", sans-serif; text-transform: uppercase; letter-spacing: 0.02em; line-height: 0.92; color: var(--ink);
+  text-shadow: 0 4px 28px rgba(20,10,4,0.65), 0 2px 4px rgba(20,10,4,0.5); white-space: nowrap; }
+.kick { position: absolute; font: 800 30px/1 Nunito, sans-serif; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ink);
+  text-shadow: 0 2px 14px rgba(20,10,4,0.8); white-space: nowrap; }
+.body { position: absolute; font: 700 40px/1.2 Nunito, sans-serif; color: var(--ink); text-shadow: 0 2px 16px rgba(20,10,4,0.85); }
+.c { left: 0; width: 1920px; text-align: center; }
+.acc { color: var(--sun); }
+
+/* etiqueta de nome / rótulo (retângulo de tinta, não pílula) */
+.tag { position: absolute; padding: 12px 22px 13px; background: rgba(28,14,6,0.82); border-left: 6px solid var(--sun); white-space: nowrap; }
+.tag b { display: block; font: 400 52px/1 "League Gothic", sans-serif; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink); }
+.tag span { display: block; margin-top: 6px; font: 600 30px/1.15 Nunito, sans-serif; color: #E7D6BC; }
+
+/* rótulos de diagrama com linha guia */
+.lbl { position: absolute; font: 800 34px/1.1 Nunito, sans-serif; color: var(--ink); text-shadow: 0 2px 12px rgba(20,10,4,0.9); white-space: nowrap; }
+.lbl small { display: block; font: 600 28px/1.2 Nunito, sans-serif; color: #E7D6BC; }
+
+/* personagens */
+.char { position: absolute; overflow: visible; }
+.coin { position: absolute; width: 96px; height: 96px; margin: -48px 0 0 -48px; border-radius: 50%; background: var(--atp); border: 5px solid #D6F7DC;
+  color: #0E3318; font: 900 28px/86px Nunito, sans-serif; text-align: center; box-shadow: 0 6px 14px rgba(0,0,0,0.35); }

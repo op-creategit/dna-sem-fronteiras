@@ -1,0 +1,86 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .c04-cam { position: absolute; inset: 0; }
+    .c04-hr { top: 300px; font-size: 220px; }
+    #c04-q1 { top: 300px; font-size: 140px; }
+    #c04-q2 { top: 440px; font-size: 140px; }
+  </style>
+  <div id="root" data-composition-id="c04" data-width="1920" data-height="1080">
+    <div class="c04-cam" id="c04-c1">
+      <div class="plate"><img src="assets/plates/sombra.jpg" alt="" /></div>
+      <svg class="full" viewBox="0 0 1920 1080" data-layout-ignore>
+        <g fill="none" stroke="#F7EEDC" stroke-width="4">
+          <path id="c04-l1" d="M1290 345 L1150 372" />
+          <path id="c04-l2" d="M1290 545 L850 490" />
+        </g>
+        <circle id="c04-d1" cx="1140" cy="374" r="9" fill="#F7EEDC" />
+        <circle id="c04-d2" cx="840" cy="488" r="9" fill="#F7EEDC" />
+      </svg>
+      <div class="lbl" id="c04-t1" style="left:1305px;top:315px">Precisa ofegar<small>para perder calor</small></div>
+      <div class="lbl" id="c04-t2" style="left:1305px;top:515px">Não sua</div>
+      <div class="lbl" id="c04-t3" style="left:1305px;top:660px;color:var(--sun)">e não dá para ofegar galopando</div>
+    </div>
+    <div class="c04-cam" id="c04-c2">
+      <div class="plate"><img src="assets/plates/rosto.jpg" alt="" /></div>
+      <svg class="full" viewBox="0 0 1920 1080" data-layout-ignore>
+        <path id="c04-l3" d="M620 330 L895 305" fill="none" stroke="#F7EEDC" stroke-width="4" />
+        <circle id="c04-d3" cx="905" cy="304" r="9" fill="#F7EEDC" />
+      </svg>
+      <div class="lbl" id="c04-t4" style="left:180px;top:290px">Suor<small>o ar-condicionado humano</small></div>
+    </div>
+    <div class="c04-cam" id="c04-c3">
+      <div class="plate" id="c04-pl3"><img src="assets/plates/pegadas.jpg" alt="" /></div>
+      <div class="full" id="c04-tint" style="background:#6B1E05;mix-blend-mode:multiply"></div>
+    </div>
+    <div class="shade"></div>
+    <div class="dark" id="c04-dk"></div>
+    <div class="disp c c04-hr" id="c04-h1">Hora 1</div>
+    <div class="disp c c04-hr" id="c04-h2">Hora 2</div>
+    <div class="disp c c04-hr acc" id="c04-h3">Hora 3</div>
+    <div class="disp c" id="c04-q1">De onde vem a energia</div>
+    <div class="disp c acc" id="c04-q2">para correr por horas?</div>
+  </div>
+  <script>
+    /*@T*/const T = {"c04a":[0.4,5.558,"E aqui está o problema dele: o antílope não sua. Para esfriar, precisa parar e ofegar."],"c04b":[5.908,8.292,"E ninguém consegue ofegar galopando."],"c04c":[9.042,11.41,"Pode descansar, amigo. Eu continuo.",[0.11,0.94,1,1,0.5,0.52,0.86,0.87,0.5,0.56,1,0.85,0.82,0.67,0.11,0.56,1,0.9,0.72,0.69,0.79,0.65,0.61,1,1,0.99,0.98,0.65,0.95,1,0.82,0.9,0.93,1,0.98,0.91,0.66,0.32,0.32,0.49,0.73,0.55,0.27,0.18,0.72,1,0.95,0.51,0.13,0.16,0.59,1,0.98,0.77,0.24,0.36,0.69,0.59,0.57,0.64,0.78,0.94,0.79,0.55,0.39,0.23,0.22,0.17,0.18,0.1,0.07,0.05]],"c04d":[12.06,15.375,"Tamu segue as pegadas, num trote calmo. Hora após hora."],"c04e":[18.925,24.083,"E é aí que surge a grande pergunta: de onde vem a energia para correr por horas, sem parar?"]}; const D = 24.783;/*@T-end*/
+    const tl = gsap.timeline({ paused: true });
+    const { K, E, IN, OUT, CAM } = KIT.make(tl, T);
+    gsap.set(["#c04-c2", "#c04-c3", "#c04-l1", "#c04-l2", "#c04-l3", "#c04-d1", "#c04-d2", "#c04-d3", "#c04-t1", "#c04-t2", "#c04-t3", "#c04-t4", ".c04-hr", "#c04-q1", "#c04-q2", "#c04-dk"], { opacity: 0 });
+    const DRAW = (l, d, t) => { tl.fromTo(l, { opacity: 1, strokeDasharray: 600, strokeDashoffset: 600 }, { opacity: 1, strokeDashoffset: 0, duration: 0.35, ease: "power2.out", immediateRender: false }, t); tl.fromTo(d, { opacity: 0, scale: 0, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.25, ease: "back.out(2)", immediateRender: false }, t); };
+
+    // o antílope à sombra: sem suor, só ofegando
+    CAM("#c04-c1", 0, 9.0, { scale: 1.0, x: 0 }, { scale: 1.06, x: -30 });
+    DRAW("#c04-l2", "#c04-d2", K("c04a", "não sua") - 0.2);
+    IN("#c04-t2", K("c04a", "não sua") - 0.05, 0.3);
+    DRAW("#c04-l1", "#c04-d1", K("c04a", "ofegar") - 0.3);
+    IN("#c04-t1", K("c04a", "ofegar") - 0.1, 0.3);
+    IN("#c04-t3", K("c04b", "galopando") - 0.3, 0.35);
+    // Tamu suando
+    const tc = T.c04c[0] - 0.25;
+    tl.set("#c04-c2", { opacity: 1 }, tc);
+    tl.set(["#c04-t1", "#c04-t2", "#c04-t3", "#c04-l1", "#c04-l2", "#c04-d1", "#c04-d2"], { opacity: 0 }, tc + 0.05);
+    CAM("#c04-c2", tc, 3.2, { scale: 1.12, x: 40, y: 30 }, { scale: 1.02, x: 0, y: 0 });
+    DRAW("#c04-l3", "#c04-d3", tc + 0.6);
+    IN("#c04-t4", tc + 0.7, 0.3);
+    // hora após hora
+    const th = K("c04d", "Hora");
+    const tp = T.c04d[0] - 0.2;
+    tl.set("#c04-c3", { opacity: 1 }, tp);
+    tl.set(["#c04-t4", "#c04-l3", "#c04-d3"], { opacity: 0 }, tp + 0.05);
+    CAM("#c04-pl3", tp, D - tp, { scale: 1.05, x: -60 }, { scale: 1.22, x: 60 });
+    tl.fromTo("#c04-tint", { opacity: 0 }, { opacity: 0.45, duration: 6.5, ease: "none", immediateRender: false }, tp);
+    const hs = [th + 0.3, E("c04d") + 0.75, E("c04d") + 1.85];
+    ["#c04-h1", "#c04-h2", "#c04-h3"].forEach((h, i) => {
+      tl.fromTo(h, { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.22, ease: "expo.out", immediateRender: false }, hs[i]);
+      tl.to(h, { opacity: 0, duration: 0.15 }, (hs[i + 1] || T.c04e[0]) - 0.18);
+    });
+    // a grande pergunta
+    tl.to("#c04-dk", { opacity: 0.55, duration: 0.5 }, T.c04e[0] - 0.2);
+    IN("#c04-q1", K("c04e", "energia") - 0.3, 0.4);
+    IN("#c04-q2", K("c04e", "horas") - 0.3, 0.4);
+    // mergulho: a câmera avança para dentro
+    tl.to(["#c04-q1", "#c04-q2"], { opacity: 0, scale: 1.6, duration: 0.45, ease: "power3.in" }, D - 0.5);
+    tl.to("#c04-pl3", { scale: 2.2, duration: 0.5, ease: "power3.in" }, D - 0.5);
+    window.__timelines["c04"] = tl;
+  </script>
+</template>
