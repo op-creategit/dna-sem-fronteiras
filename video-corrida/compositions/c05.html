@@ -1,0 +1,82 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .c05-cam { position: absolute; inset: 0; }
+    #c05-mag { position: absolute; left: 120px; top: 110px; }
+    #c05-mag .kick { position: relative; display: block; }
+    #c05-mag .disp { position: relative; display: block; font-size: 120px; margin-top: 8px; }
+  </style>
+  <div id="root" data-composition-id="c05" data-width="1920" data-height="1080">
+    <div class="c05-cam" id="c05-c1"><div class="plate"><img src="assets/plates/corredor2.jpg" alt="" /></div></div>
+    <div class="c05-cam" id="c05-c2"><div class="plate"><img src="assets/plates/musculo.jpg" alt="" /></div></div>
+    <div class="c05-cam" id="c05-c3"><div class="plate"><img src="assets/plates/mito.jpg" alt="" /></div></div>
+    <div class="shade"></div>
+    <div id="c05-mag"><span class="kick">aumento <span id="c05-x">1</span>×</span>
+      <span class="disp" id="c05-w1">Perna</span><span class="disp" id="c05-w2" style="position:absolute;top:38px">Músculo</span><span class="disp" id="c05-w3" style="position:absolute;top:38px">Célula</span></div>
+    <div class="full" id="c05-flash" style="background:#FFE7C2"></div>
+    <div class="abs" id="c05-mw" style="left:730px;top:470px;width:460px;height:352px">
+      <!--@CHAR mito c05m "position:absolute;left:0;top:0;width:460px;height:352px"--><svg style="position:absolute;left:0;top:0;width:460px;height:352px" class="char mito" id="c05m-mito" viewBox="0 0 300 230" data-layout-ignore>
+  <g id="c05m-mbody">
+    <ellipse cx="155" cy="214" rx="95" ry="10" fill="rgba(0,0,0,0.28)" />
+    <path d="M38 128 C 36 62, 120 34, 168 42 C 238 54, 278 92, 268 142 C 258 192, 184 204, 132 197 C 72 190, 40 170, 38 128 Z" fill="#E9783A" stroke="#FFC48A" stroke-width="6" />
+    <path d="M70 168 C 84 140, 100 188, 116 160 C 132 132, 148 190, 164 160 C 180 132, 196 186, 212 158 C 224 138, 238 168, 246 152" fill="none" stroke="#B9481E" stroke-width="7" stroke-linecap="round" opacity="0.6" />
+    <ellipse cx="106" cy="132" rx="13" ry="8" fill="#FF9C7A" opacity="0.7" />
+    <ellipse cx="222" cy="132" rx="13" ry="8" fill="#FF9C7A" opacity="0.7" />
+    <g id="c05m-eyes">
+      <ellipse cx="140" cy="104" rx="15" ry="18" fill="#FFF6EA" />
+      <ellipse cx="188" cy="104" rx="15" ry="18" fill="#FFF6EA" />
+      <circle cx="144" cy="107" r="8" fill="#2A1408" />
+      <circle cx="192" cy="107" r="8" fill="#2A1408" />
+      <circle cx="147" cy="103" r="2.6" fill="#FFF" />
+      <circle cx="195" cy="103" r="2.6" fill="#FFF" />
+    </g>
+    <ellipse class="c05m-mouth" cx="164" cy="146" rx="17" ry="3" fill="#3A1408" />
+    <path d="M108 54 C 110 16, 204 12, 208 50 Z" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <rect x="96" y="47" width="124" height="11" rx="5" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+  </g>
+</svg><!--@/CHAR-->
+    </div>
+    <div class="tag" id="c05-n" style="left:1240px;top:430px"><b>Mito</b><span>a mitocôndria: usina de energia da célula</span></div>
+    <div class="coin c05-coin" style="left:640px;top:520px">ATP</div>
+    <div class="coin c05-coin" style="left:600px;top:680px">ATP</div>
+    <div class="coin c05-coin" style="left:1290px;top:640px">ATP</div>
+    <div class="coin c05-coin" style="left:1340px;top:800px">ATP</div>
+    <div class="coin c05-coin" style="left:760px;top:840px">ATP</div>
+    <div class="coin c05-coin" style="left:1180px;top:880px">ATP</div>
+    <div class="lbl" id="c05-moeda" style="left:1240px;top:440px;color:var(--atp)">ATP<small>a moeda de energia do corpo</small></div>
+  </div>
+  <script>
+    /*@T*/const T = {"c05a":[0.3,5.584,"Para descobrir, vamos entrar no corpo de Tamu. Na perna. No músculo. Dentro de uma célula."],"c05b":[6.934,11.08,"Opa, visita! Prazer, eu sou a mitocôndria, a usina de energia da célula.",[0.57,1,0.77,0.1,0.15,1,0.66,0.44,0.79,0.91,0.63,0.48,0.54,0.75,0.82,0.74,0.22,0.03,0.07,0.48,0.59,0.34,0.16,0.06,0.08,0.06,0.05,0.03,0.12,0.75,1,0.93,0.59,0.45,0.58,0.99,0.99,1,0.81,0.7,0.97,0.89,0.79,0.48,0.41,0.5,0.61,0.96,0.94,0.96,0.71,0.91,0.91,0.39,0.05,0.5,1,0.52,0.06,0.02,0.15,0.31,0.83,0.88,0.82,0.78,0.81,0.76,0.48,0.56,0.75,0.8,0.75,0.6,0.26,0.03,0.26,0.8,0.86,0.79,0.76,0.55,0.49,0.62,0.92,0.9,0.85,0.93,0.77,0.42,0.6,0.75,0.91,0.74,0.82,0.85,0.74,0.54,0.5,0.62,0.59,0.67,0.85,0.91,0.6,0.29,0.87,0.54,0.45,0.41,0.48,0.36,0.73,0.65,0.56,0.41,0.36,0.3,0.29,0.23,0.2,0.14,0.14,0.05,0.01]],"c05c":[11.43,17.238,"Aqui eu fabrico ATP, a moeda de energia do corpo. Cada passada do Tamu gasta um monte delas.",[0.55,0.84,0.32,0.07,0.39,0.55,0.87,1,0.91,0.71,0.28,0.18,0.83,0.99,0.49,0.48,0.74,0.82,1,0.45,0.09,0.13,0.82,0.95,0.5,0.07,0.07,0.78,0.89,0.6,0.16,0.03,0.02,0.57,0.98,0.79,0.78,0.64,0.36,0.08,0.03,0.02,0.06,0.75,0.79,0.89,0.9,0.88,0.91,0.87,0.92,0.98,0.91,0.76,0.39,0.9,0.71,0.47,0.74,0.92,0.88,0.75,0.92,0.86,0.78,0.69,0.69,0.69,0.65,0.83,0.91,0.88,0.45,0.51,0.64,0.14,0.03,0.24,0.6,0.91,0.87,0.56,0.2,0.1,0.02,0.08,0.29,0.38,0.15,0.04,0.06,0.09,0.11,0.1,0.07,0.04,0.02,0.01,0.27,0.83,0.92,0.71,0.29,0.88,0.79,0.18,0.03,0.79,0.93,0.45,0.48,0.43,0.4,0.63,0.95,0.85,0.62,0.4,0.76,0.55,0.44,0.63,0.37,0.04,0.26,0.92,0.8,0.73,0.82,0.83,0.87,0.76,0.45,0.35,0.65,0.95,0.85,0.66,0.43,0.5,0.15,0.16,0.78,0.78,0.73,0.77,0.82,0.79,0.75,0.71,0.62,0.33,0.5,0.65,0.54,0.57,0.4,0.41,0.83,0.64,0.58,0.53,0.37,0.32,0.27,0.2,0.16,0.42,0.46,0.46,0.44,0.3,0.12,0,0]]}; const D = 17.938;/*@T-end*/
+    const tl = gsap.timeline({ paused: true });
+    const { K, E, IN, OUT, POP, CAM, LIPS, BLINK, BOB, COUNT } = KIT.make(tl, T);
+    gsap.set(["#c05-c2", "#c05-c3", "#c05-w2", "#c05-w3", "#c05-mw", "#c05-n", ".c05-coin", "#c05-moeda", "#c05-flash"], { opacity: 0 });
+    // perna -> músculo -> célula, cada vez mais perto
+    const t1 = K("c05a", "perna"), t2 = K("c05a", "músculo"), t3 = K("c05a", "célula");
+    CAM("#c05-c1", 0, t2 - 0.2, { scale: 1.0, x: 0, y: 0 }, { scale: 2.4, x: -60, y: -180 }, "power2.in");
+    IN("#c05-mag", 0.2, 0.4);
+    COUNT("#c05-x", t1 - 0.2, t2 - t1, 1, 10);
+    tl.set("#c05-c2", { opacity: 1 }, t2 - 0.2);
+    CAM("#c05-c2", t2 - 0.2, t3 - t2 + 0.2, { scale: 1.8 }, { scale: 2.6, x: 120 }, "power2.in");
+    OUT("#c05-w1", t2 - 0.25, 0.15); IN("#c05-w2", t2 - 0.15, 0.25);
+    COUNT("#c05-x", t2, t3 - t2, 10, 1000, (n) => Math.round(n).toLocaleString("pt-BR"));
+    tl.set("#c05-c3", { opacity: 1 }, t3 - 0.05);
+    CAM("#c05-c3", t3 - 0.05, D - t3, { scale: 1.9 }, { scale: 1.0 }, "expo.out");
+    OUT("#c05-w2", t3 - 0.1, 0.15); IN("#c05-w3", t3, 0.25);
+    COUNT("#c05-x", t3, 1.2, 1000, 10000, (n) => Math.round(n).toLocaleString("pt-BR"));
+    tl.fromTo("#c05-flash", { opacity: 0.55 }, { opacity: 0, duration: 0.5, ease: "power2.out", immediateRender: false }, t3 - 0.05);
+    OUT("#c05-mag", E("c05a") + 0.6, 0.3);
+    // o Mito
+    const tm = T.c05b[0] - 0.35;
+    tl.fromTo("#c05-mw", { opacity: 0, scale: 0.2, y: 80 }, { opacity: 1, scale: 1, y: 0, duration: 0.55, ease: "back.out(1.8)", immediateRender: false }, tm);
+    IN("#c05-n", T.c05b[0] + 0.3, 0.4, { x: -20 }, { x: 0 });
+    BOB("#c05m-mbody", D, 6, 2.2, 2);
+    LIPS(".c05m-mouth", ["c05b", "c05c"], 3, 22, D);
+    BLINK("#c05m-eyes", [tm + 1.6, tm + 4.2, tm + 7.5, tm + 10.1]);
+    // ATP: a moeda
+    OUT("#c05-n", K("c05c", "ATP") - 0.3, 0.2);
+    gsap.utils.toArray(".c05-coin").forEach((c, i) => POP(c, K("c05c", "ATP") + i * 0.08));
+    IN("#c05-moeda", K("c05c", "moeda") - 0.1, 0.3);
+    gsap.utils.toArray(".c05-coin").forEach((c, i) => tl.to(c, { x: -900 - i * 40, y: -120 + i * 30, opacity: 0, duration: 0.7, ease: "power2.in" }, K("c05c", "passada") + i * 0.12));
+    window.__timelines["c05"] = tl;
+  </script>
+</template>

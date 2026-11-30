@@ -1,0 +1,28 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #c15-t { top: 250px; font-size: 220px; letter-spacing: 0.04em; }
+    #c15-s { top: 500px; }
+  </style>
+  <div id="root" data-composition-id="c15" data-width="1920" data-height="1080">
+    <div class="plate" id="c15-pl"><img src="assets/plates/amanhecer.jpg" alt="" /></div>
+    <div class="shade"></div>
+    <div class="dark" id="c15-dk"></div>
+    <div class="disp c" id="c15-t">Nascidos para correr</div>
+    <div class="kick c" id="c15-s">e o combustível dessa história: <span class="acc">a gordura</span></div>
+    <div class="full" id="c15-veil" style="background:#140A04"></div>
+  </div>
+  <script>
+    /*@T*/const T = {"c15a":[0.5,4.986,"Então, da próxima vez que você correr, lembre: você descende de corredores."],"c15b":[5.936,8.69,"E o combustível dessa história... é a gordura."]}; const D = 12.29;/*@T-end*/
+    const tl = gsap.timeline({ paused: true });
+    const { K, E, IN, OUT, CAM } = KIT.make(tl, T);
+    gsap.set(["#c15-t", "#c15-s"], { opacity: 0 });
+    tl.fromTo("#c15-veil", { opacity: 1 }, { opacity: 0, duration: 1.2, ease: "power2.out" }, 0);
+    CAM("#c15-pl", 0, D, { scale: 1.0, y: 40 }, { scale: 1.22, y: -30 });
+    tl.fromTo("#c15-dk", { opacity: 0 }, { opacity: 0.45, duration: 1.0 }, E("c15b") - 0.2);
+    tl.fromTo("#c15-t", { opacity: 0, scale: 1.15 }, { opacity: 1, scale: 1, duration: 0.6, ease: "expo.out", immediateRender: false }, E("c15b") + 0.15);
+    IN("#c15-s", E("c15b") + 0.8, 0.5);
+    tl.to("#c15-veil", { opacity: 1, duration: 0.6, ease: "power2.in" }, D - 0.65);
+    window.__timelines["c15"] = tl;
+  </script>
+</template>

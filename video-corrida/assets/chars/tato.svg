@@ -1,0 +1,41 @@
+<svg class="char tato" id="@-tato" viewBox="-10 0 640 150" data-layout-ignore>
+  <g id="@-chain">
+    <line x1="70" y1="75" x2="575" y2="75" stroke="#B8860B" stroke-width="7" stroke-linecap="round" id="@-bond" />
+    <circle class="@-b" data-i="1" cx="135" cy="75" r="15" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <circle class="@-b" data-i="2" cx="165" cy="75" r="15" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <circle class="@-b" data-i="3" cx="195" cy="75" r="15" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <circle class="@-b" data-i="4" cx="225" cy="75" r="15" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <circle class="@-b" data-i="5" cx="255" cy="75" r="15" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <circle class="@-b" data-i="6" cx="285" cy="75" r="15" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <circle class="@-b" data-i="7" cx="315" cy="75" r="15" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <circle class="@-b" data-i="8" cx="345" cy="75" r="15" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <circle class="@-b" data-i="9" cx="375" cy="75" r="15" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <circle class="@-b" data-i="10" cx="405" cy="75" r="15" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <circle class="@-b" data-i="11" cx="435" cy="75" r="15" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <circle class="@-b" data-i="12" cx="465" cy="75" r="15" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <circle class="@-b" data-i="13" cx="495" cy="75" r="15" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <circle class="@-b" data-i="14" cx="525" cy="75" r="15" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <circle class="@-b" data-i="15" cx="555" cy="75" r="15" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <g id="@-head">
+      <circle cx="70" cy="75" r="50" fill="#F6C445" stroke="#9C6A0C" stroke-width="5" />
+      <ellipse cx="48" cy="88" rx="9" ry="6" fill="#F59E6B" opacity="0.7" />
+      <ellipse cx="96" cy="88" rx="9" ry="6" fill="#F59E6B" opacity="0.7" />
+      <g id="@-eyes">
+        <ellipse cx="56" cy="64" rx="10" ry="13" fill="#FFF8E8" />
+        <ellipse cx="88" cy="64" rx="10" ry="13" fill="#FFF8E8" />
+        <circle cx="59" cy="67" r="5.5" fill="#2A1408" />
+        <circle cx="91" cy="67" r="5.5" fill="#2A1408" />
+        <circle cx="61" cy="64" r="1.8" fill="#FFF" />
+        <circle cx="93" cy="64" r="1.8" fill="#FFF" />
+      </g>
+      <g id="@-sleep" opacity="0">
+        <path d="M46 66 Q56 72 66 66 M78 66 Q88 72 98 66" fill="none" stroke="#2A1408" stroke-width="4" stroke-linecap="round" />
+      </g>
+      <ellipse class="@-mouth" cx="72" cy="96" rx="11" ry="3" fill="#3A1408" />
+      <g id="@-coa" opacity="0">
+        <rect x="34" y="4" width="74" height="30" rx="6" fill="#FF7AA2" stroke="#7A1E3C" stroke-width="3" />
+        <text x="71" y="26" text-anchor="middle" font-family="Nunito" font-weight="900" font-size="20" fill="#3A0A1C">CoA</text>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    .c13-ch { top: 150px; font-size: 92px; }
+  </style>
+  <div id="root" data-composition-id="c13" data-width="1920" data-height="1080">
+    <div class="full" id="c13-w1"><div class="plate" id="c13-pl1"><img src="assets/plates/fim_cacada.jpg" alt="" /></div></div>
+    <div class="full" id="c13-w2"><div class="plate" id="c13-pl2"><img src="assets/plates/fogueira.jpg" alt="" /></div></div>
+    <div class="shade"></div>
+    <div class="disp" id="c13-h" style="left:114px;top:130px;font-size:200px">Hora 5</div>
+    <div class="disp c13-ch" id="c13-c1" style="left:150px">Mais carne</div>
+    <div class="disp c13-ch" id="c13-a1" style="left:590px">→</div>
+    <div class="disp c13-ch" id="c13-c2" style="left:690px">mais energia</div>
+    <div class="disp c13-ch" id="c13-a2" style="left:1180px">→</div>
+    <div class="disp c13-ch" id="c13-c3" style="left:1280px">cérebros maiores</div>
+    <div class="disp c acc" id="c13-hu" style="top:330px;font-size:240px">Humanos</div>
+    <div class="full" id="c13-veil" style="background:#140A04"></div>
+  </div>
+  <script>
+    /*@T*/const T = {"c13a":[0.8,4.678,"Hora cinco. Superaquecido, o antílope não consegue mais fugir."],"c13b":[5.528,8.718,"Obrigado, amigo. Hoje a minha família vai comer.",[0.1,1,0.92,0.56,0.85,0.72,0.89,0.39,0.21,0.71,1,0.95,0.95,0.89,0.59,0.36,0.53,0.94,1,0.84,0.7,0.82,0.97,0.99,0.88,0.67,0.31,0.25,0.29,0.61,0.52,0.34,0.13,0.14,0.17,0.12,0.08,0.04,0.02,0.25,0.73,1,1,1,1,0.93,0.84,0.93,0.98,0.57,0.85,0.89,0.81,0.93,1,0.67,0.31,0.37,0.84,0.95,0.77,0.79,0.99,0.96,0.8,0.63,0.51,0.9,1,0.81,0.5,0.28,0.72,1,1,0.83,0.35,0.08,0.17,0.6,0.97,0.53,0.47,0.47,0.61,0.44,0.33,0.24,0.2,0.2,0.18,0.25,0.24,0.21,0.03,0]],"c13c":[10.468,16.937,"Mais carne, mais energia, cérebros maiores. Para muitos cientistas, correr ajudou a nos tornar... humanos."]}; const D = 18.437;/*@T-end*/
+    const tl = gsap.timeline({ paused: true });
+    const { K, E, IN, OUT, CAM } = KIT.make(tl, T);
+    gsap.set(["#c13-w2", "#c13-h", ".c13-ch", "#c13-hu", "#c13-veil"], { opacity: 0 });
+    // corte seco vindo do corpo: a caçada termina no fim da tarde
+    CAM("#c13-pl1", 0, 11, { scale: 1.12, x: 80 }, { scale: 1.02, x: 0 });
+    tl.fromTo("#c13-h", { opacity: 0, scale: 1.25 }, { opacity: 1, scale: 1, duration: 0.25, ease: "expo.out", immediateRender: false }, K("c13a", "Hora") - 0.05);
+    OUT("#c13-h", E("c13a") + 0.3, 0.3);
+    // a noite cai: a fogueira
+    const tf = E("c13b") + 0.5;
+    tl.fromTo("#c13-w2", { opacity: 0 }, { opacity: 1, duration: 1.4, ease: "sine.inOut", immediateRender: false }, tf);
+    CAM("#c13-pl2", tf, D - tf, { scale: 1.0 }, { scale: 1.1 });
+    IN("#c13-c1", K("c13c", "carne") - 0.25, 0.35);
+    IN("#c13-a1", K("c13c", "energia") - 0.4, 0.25);
+    IN("#c13-c2", K("c13c", "energia") - 0.3, 0.35);
+    IN("#c13-a2", K("c13c", "cérebros") - 0.4, 0.25);
+    IN("#c13-c3", K("c13c", "cérebros") - 0.3, 0.35);
+    tl.fromTo("#c13-hu", { opacity: 0, scale: 1.2, filter: "blur(14px)" }, { opacity: 1, scale: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out", immediateRender: false }, K("c13c", "humanos") - 0.1);
+    tl.to("#c13-veil", { opacity: 1, duration: 0.5, ease: "power2.in" }, D - 0.55);
+    window.__timelines["c13"] = tl;
+  </script>
+</template>

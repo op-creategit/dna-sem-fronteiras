@@ -1,0 +1,151 @@
+{
+  "titulo": "Nascidos para correr",
+  "vozes": {
+    "N": { "nome": "Narradora", "voz": "pf_dora", "vel": 0.95, "semitons": 0 },
+    "T": { "nome": "Tamu", "voz": "pm_santa", "vel": 0.9, "semitons": -2 },
+    "M": { "nome": "Mito", "voz": "pm_alex", "vel": 1.0, "semitons": 0 },
+    "P": { "nome": "Tato", "voz": "pm_santa", "vel": 1.08, "semitons": 3 }
+  },
+  "cenas": [
+    {
+      "id": "c01", "nome": "Abertura", "pre": 2.2,
+      "falas": [
+        { "id": "c01a", "q": "N", "cap": "Savana africana. Quase dois milhões de anos atrás. Meio-dia." },
+        { "id": "c01b", "q": "N", "cap": "O sol está a pino, e o chão ferve." },
+        { "id": "c01c", "q": "N", "cap": "De um lado, um antílope, que corre quase o dobro do humano mais rápido do mundo." },
+        { "id": "c01d", "q": "N", "cap": "Do outro, um caçador. Sem arco, sem flecha. Só com as próprias pernas." },
+        { "id": "c01e", "q": "N", "cap": "Quem você acha que vence essa corrida?", "pausa": 1.6 }
+      ]
+    },
+    {
+      "id": "c02", "nome": "Título", "pre": 0.3, "pos": 2.6,
+      "falas": [
+        { "id": "c02a", "q": "N", "cap": "Spoiler: o caçador. E o segredo dessa vitória está escondido numa coisa que muita gente quer perder...", "say": "Spóiler: o caçador. E o segredo dessa vitória está escondido numa coisa que muita gente quer perder...", "pausa": 0.5 },
+        { "id": "c02b", "q": "N", "cap": "A gordura." }
+      ]
+    },
+    {
+      "id": "c03", "nome": "A caçada", "pre": 0.6,
+      "falas": [
+        { "id": "c03a", "q": "T", "cap": "Eu não preciso ser mais rápido. Só preciso não parar.", "pausa": 0.3 },
+        { "id": "c03b", "q": "N", "cap": "Esse é Tamu, um Homo erectus. Muitos cientistas acreditam que nossos ancestrais caçavam assim: na caça de persistência.", "say": "Esse é Tamu, um Homo eréctus. Muitos cientistas acreditam que nossos ancestrais caçavam assim: na caça de persistência." },
+        { "id": "c03c", "q": "N", "cap": "O antílope dispara. Seus músculos queimam açúcar a toda velocidade, sem esperar o oxigênio." },
+        { "id": "c03d", "q": "N", "cap": "É energia rápida. Mas acaba rápido, e esquenta o corpo." }
+      ]
+    },
+    {
+      "id": "c04", "nome": "O calor", "pre": 0.4,
+      "falas": [
+        { "id": "c04a", "q": "N", "cap": "E aqui está o problema dele: o antílope não sua. Para esfriar, precisa parar e ofegar." },
+        { "id": "c04b", "q": "N", "cap": "E ninguém consegue ofegar galopando.", "pausa": 0.4 },
+        { "id": "c04c", "q": "T", "cap": "Pode descansar, amigo. Eu continuo.", "pausa": 0.3 },
+        { "id": "c04d", "q": "N", "cap": "Tamu segue as pegadas, num trote calmo. Hora após hora.", "pausa": 3.2 },
+        { "id": "c04e", "q": "N", "cap": "E é aí que surge a grande pergunta: de onde vem a energia para correr por horas, sem parar?" }
+      ]
+    },
+    {
+      "id": "c05", "nome": "Mergulho", "pre": 0.3,
+      "falas": [
+        { "id": "c05a", "q": "N", "cap": "Para descobrir, vamos entrar no corpo de Tamu. Na perna. No músculo. Dentro de uma célula.", "pausa": 1.0 },
+        { "id": "c05b", "q": "M", "cap": "Opa, visita! Prazer, eu sou a mitocôndria, a usina de energia da célula." },
+        { "id": "c05c", "q": "M", "cap": "Aqui eu fabrico ATP, a moeda de energia do corpo. Cada passada do Tamu gasta um monte delas.", "say": "Aqui eu fabrico á tê pê, a moeda de energia do corpo. Cada passada do Tamu gasta um monte delas." }
+      ]
+    },
+    {
+      "id": "c06", "nome": "Os dois tanques", "pre": 0.2,
+      "falas": [
+        { "id": "c06a", "q": "N", "cap": "E toda usina precisa de combustível. O corpo tem dois tanques." },
+        { "id": "c06b", "q": "N", "cap": "O primeiro é o glicogênio: o açúcar guardado no músculo e no fígado." },
+        { "id": "c06c", "q": "N", "cap": "O segundo é a gordura." },
+        { "id": "c06d", "q": "N", "cap": "Pergunta rápida: quanta energia a mais você acha que tem na gordura? O dobro? Dez vezes mais?", "pausa": 2.0 },
+        { "id": "c06e", "q": "N", "cap": "Numa pessoa magra, mais de trinta vezes!" },
+        { "id": "c06f", "q": "M", "cap": "O glicogênio é o dinheiro da carteira: rápido, mas acaba logo. A gordura é a poupança: enorme, mas dá trabalho para sacar." }
+      ]
+    },
+    {
+      "id": "c07", "nome": "Tato acorda", "pre": 0.3,
+      "falas": [
+        { "id": "c07a", "q": "N", "cap": "Então vamos acompanhar um saque. Conheça o Tato." },
+        { "id": "c07b", "q": "P", "cap": "E aí! Eu sou o Tato, um ácido graxo: o palmitato. Uma corrente de dezesseis carbonos." },
+        { "id": "c07c", "q": "P", "cap": "Eu estava de boa, guardado numa célula de gordura... até que o alarme tocou!", "pausa": 1.2 },
+        { "id": "c07d", "q": "N", "cap": "O alarme é a adrenalina, o hormônio do esforço. Ela liga uma enzima, a lipase, que solta o Tato das reservas." }
+      ]
+    },
+    {
+      "id": "c08", "nome": "No sangue", "pre": 0.5,
+      "falas": [
+        { "id": "c08a", "q": "P", "cap": "Peguei carona numa proteína do sangue, a albumina. Próxima parada: músculo da perna!", "pausa": 0.6 }
+      ]
+    },
+    {
+      "id": "c09", "nome": "O porteiro", "pre": 0.3,
+      "falas": [
+        { "id": "c09a", "q": "N", "cap": "Chegando na célula, o Tato ganha uma etiqueta: a coenzima A. Isso custa o equivalente a dois ATP. É o investimento inicial.", "say": "Chegando na célula, o Tato ganha uma etiqueta: a coenzima A. Isso custa o equivalente a dois á tê pê. É o investimento inicial." },
+        { "id": "c09b", "q": "M", "cap": "Mas a minha porta é seletiva. Só entra quem vem com a carnitina." },
+        { "id": "c09c", "q": "N", "cap": "A carnitina é como um porteiro: ela carrega o Tato através da membrana, para dentro da mitocôndria.", "pausa": 0.5 },
+        { "id": "c09d", "q": "P", "cap": "Cheguei! E agora?" },
+        { "id": "c09e", "q": "M", "cap": "Agora... a gente te corta em pedacinhos.", "pausa": 0.3 },
+        { "id": "c09f", "q": "P", "cap": "Como é que é?!", "say": "Como é que é?" }
+      ]
+    },
+    {
+      "id": "c10", "nome": "Beta-oxidação", "pre": 0.4,
+      "falas": [
+        { "id": "c10a", "q": "N", "cap": "Bem-vindo à beta-oxidação: uma espiral de quatro reações que se repete." },
+        { "id": "c10b", "q": "N", "cap": "A cada volta, dois carbonos são cortados da ponta e viram uma molécula chamada acetil-CoA.", "say": "A cada volta, dois carbonos são cortados da ponta e viram uma molécula chamada acetil coenzima A." },
+        { "id": "c10c", "q": "P", "cap": "Ai! Menos dois!" },
+        { "id": "c10d", "q": "N", "cap": "E de cada volta saem dois carregadores de elétrons, um NADH e um FADH₂, como baterias carregadas.", "say": "E de cada volta saem dois carregadores de elétrons, um ene á dê agá e um éfe á dê agá dois, como baterias carregadas." },
+        { "id": "c10e", "q": "N", "cap": "Dezesseis carbonos. Sete voltas. Oito acetil-CoA.", "say": "Dezesseis carbonos. Sete voltas. Oito acetil coenzima A.", "pausa": 0.4 },
+        { "id": "c10f", "q": "P", "cap": "Estou virando picadinho... mas é por uma boa causa!" }
+      ]
+    },
+    {
+      "id": "c11", "nome": "O rendimento", "pre": 0.3,
+      "falas": [
+        { "id": "c11a", "q": "N", "cap": "Os acetil-CoA entram no ciclo de Krebs. As baterias vão para a cadeia respiratória, onde finalmente entra o oxigênio que Tamu respira.", "say": "Os acetil coenzima A entram no ciclo de Crébs. As baterias vão para a cadeia respiratória, onde finalmente entra o oxigênio que Tamu respira." },
+        { "id": "c11b", "q": "M", "cap": "Resultado: cento e seis ATP de um único Tato! Uma glicose rende uns trinta.", "say": "Resultado: cento e seis á tê pê de um único Tato! Uma glicose rende uns trinta.", "pausa": 0.4 },
+        { "id": "c11c", "q": "N", "cap": "Mas tem um preço: a gordura só queima com oxigênio, e mais devagar. Perfeita para um trote longo. Péssima para um sprint." }
+      ]
+    },
+    {
+      "id": "c12", "nome": "Um corpo feito para correr", "pre": 0.4,
+      "falas": [
+        { "id": "c12a", "q": "N", "cap": "E não foi só a bioquímica. A evolução moldou o corpo humano inteiro para correr longe." },
+        { "id": "c12b", "q": "N", "cap": "Milhões de glândulas de suor, que esfriam o corpo em movimento." },
+        { "id": "c12c", "q": "N", "cap": "Quase nenhum pelo, para o calor escapar." },
+        { "id": "c12d", "q": "N", "cap": "Um tendão de Aquiles longo, que funciona como mola." },
+        { "id": "c12e", "q": "N", "cap": "Um glúteo grande, que mantém o tronco firme na corrida." },
+        { "id": "c12f", "q": "N", "cap": "E músculos cheios de fibras lentas, recheadas de mitocôndrias." }
+      ]
+    },
+    {
+      "id": "c13", "nome": "O fim da caçada", "pre": 0.8,
+      "falas": [
+        { "id": "c13a", "q": "N", "cap": "Hora cinco. Superaquecido, o antílope não consegue mais fugir.", "pausa": 0.5 },
+        { "id": "c13b", "q": "T", "cap": "Obrigado, amigo. Hoje a minha família vai comer.", "pausa": 1.4 },
+        { "id": "c13c", "q": "N", "cap": "Mais carne, mais energia, cérebros maiores. Para muitos cientistas, correr ajudou a nos tornar... humanos.", "pausa": 0.8 }
+      ]
+    },
+    {
+      "id": "c14", "nome": "O muro", "pre": 0.6,
+      "falas": [
+        { "id": "c14a", "q": "N", "cap": "Dois milhões de anos depois, a mesma via continua dentro de você." },
+        { "id": "c14b", "q": "N", "cap": "Já ouviu falar do muro da maratona? Lá pelo quilômetro trinta, o glicogênio acaba." },
+        { "id": "c14c", "q": "N", "cap": "O corpo passa a depender da gordura, que libera energia mais devagar. As pernas pesam. O ritmo cai." },
+        { "id": "c14d", "q": "M", "cap": "Não é falta de combustível. É que eu não consigo sacar a poupança tão rápido!" },
+        { "id": "c14e", "q": "N", "cap": "A boa notícia: o treino de resistência faz o músculo fabricar mais mitocôndrias. E mais mitocôndrias queimam mais gordura." }
+      ]
+    },
+    {
+      "id": "c15", "nome": "Final", "pre": 0.5, "pos": 3.6,
+      "falas": [
+        { "id": "c15a", "q": "N", "cap": "Então, da próxima vez que você correr, lembre: você descende de corredores.", "pausa": 0.6 },
+        { "id": "c15b", "q": "N", "cap": "E o combustível dessa história... é a gordura." }
+      ]
+    },
+    {
+      "id": "c16", "nome": "Referências", "pre": 0.2, "min": 11,
+      "falas": []
+    }
+  ]
+}

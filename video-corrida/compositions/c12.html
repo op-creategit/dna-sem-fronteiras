@@ -1,0 +1,51 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(180deg, #E9C78F 0%, #B07434 70%, #6A3C16 100%); }
+    #c12-cam { position: absolute; inset: 0; }
+    #c12-in { position: absolute; inset: 0; transform-origin: 960px 0px; }
+    #c12-ov { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+  </style>
+  <div id="root" data-composition-id="c12" data-width="1920" data-height="1080">
+    <div id="c12-cam">
+      <div id="c12-in" style="scale:0.92"><div class="plate"><img src="assets/plates/corredor2.jpg" alt="" /></div></div>
+      <svg id="c12-ov" viewBox="0 0 1920 1080" data-layout-ignore>
+        <g fill="none" stroke="#F7EEDC" stroke-width="4">
+          <path id="c12-l1" d="M1230 290 L1007 313" />
+          <path id="c12-l2" d="M520 210 L858 256" />
+          <path id="c12-l3" d="M440 800 L516 857" />
+          <path id="c12-l4" d="M520 505 L805 515" />
+          <path id="c12-l5" d="M1230 600 L1007 607" />
+        </g>
+        <g fill="#F7EEDC">
+          <circle id="c12-d1" cx="997" cy="313" r="10" /><circle id="c12-d2" cx="868" cy="258" r="10" /><circle id="c12-d3" cx="524" cy="861" r="10" />
+          <circle id="c12-d4" cx="813" cy="515" r="10" /><circle id="c12-d5" cx="997" cy="607" r="10" />
+        </g>
+      </svg>
+      <div class="lbl" id="c12-t1" style="left:1245px;top:258px">Milhões de glândulas de suor<small>esfriam o corpo em movimento</small></div>
+      <div class="lbl" id="c12-t2" style="left:150px;top:170px;text-align:right;width:360px">Quase sem pelo<small>o calor escapa</small></div>
+      <div class="lbl" id="c12-t3" style="left:70px;top:735px;text-align:right;width:360px">Tendão de Aquiles<small>uma mola natural</small></div>
+      <div class="lbl" id="c12-t4" style="left:150px;top:465px;text-align:right;width:360px">Glúteo grande<small>mantém o tronco firme</small></div>
+      <div class="lbl" id="c12-t5" style="left:1245px;top:566px">Fibras lentas<small>recheadas de mitocôndrias</small></div>
+    </div>
+    <div class="kick c" id="c12-k" style="top:70px">um corpo feito para correr longe</div>
+    <div class="full" id="c12-veil" style="background:#140A04"></div>
+  </div>
+  <script>
+    /*@T*/const T = {"c12a":[0.4,5.451,"E não foi só a bioquímica. A evolução moldou o corpo humano inteiro para correr longe."],"c12b":[5.801,9.508,"Milhões de glândulas de suor, que esfriam o corpo em movimento."],"c12c":[9.858,12.255,"Quase nenhum pelo, para o calor escapar."],"c12d":[12.605,15.59,"Um tendão de Aquiles longo, que funciona como mola."],"c12e":[15.94,19.231,"Um glúteo grande, que mantém o tronco firme na corrida."],"c12f":[19.581,23.417,"E músculos cheios de fibras lentas, recheadas de mitocôndrias."]}; const D = 24.117;/*@T-end*/
+    const tl = gsap.timeline({ paused: true });
+    const { K, E, IN, OUT, CAM } = KIT.make(tl, T);
+    const ids = [1, 2, 3, 4, 5];
+    gsap.set(ids.flatMap((i) => [`#c12-l${i}`, `#c12-d${i}`, `#c12-t${i}`]).concat(["#c12-k"]), { opacity: 0 });
+    tl.fromTo("#c12-veil", { opacity: 1 }, { opacity: 0, duration: 0.7, ease: "power2.out" }, 0);
+    CAM("#c12-cam", 0, D, { scale: 1.0, x: 0 }, { scale: 1.04, x: -10 });
+    IN("#c12-k", K("c12a", "evolução") - 0.2, 0.4);
+    const at = [K("c12b", "suor") - 0.6, K("c12c", "pelo") - 0.4, K("c12d", "Aquiles") - 0.5, K("c12e", "glúteo") - 0.4, K("c12f", "fibras") - 0.4];
+    at.forEach((t, i) => {
+      const n = i + 1;
+      tl.fromTo(`#c12-l${n}`, { opacity: 1, strokeDasharray: 600, strokeDashoffset: 600 }, { opacity: 1, strokeDashoffset: 0, duration: 0.4, ease: "power2.out", immediateRender: false }, t);
+      tl.fromTo(`#c12-d${n}`, { opacity: 0, scale: 0, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2.5)", immediateRender: false }, t);
+      IN(`#c12-t${n}`, t + 0.15, 0.35, { x: n === 1 || n === 5 ? -16 : 16 }, { x: 0 });
+    });
+    window.__timelines["c12"] = tl;
+  </script>
+</template>

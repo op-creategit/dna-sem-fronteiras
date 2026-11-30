@@ -1,0 +1,131 @@
+<template>
+  <style>
+    #root { position: absolute; inset: 0; overflow: hidden; }
+    #c11-dg { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; }
+    #c11-sb { position: absolute; left: 240px; top: 250px; width: 1300px; }
+    .c11-row { position: relative; height: 170px; }
+    .c11-row .k { position: absolute; left: 0; top: 0; font: 800 36px/1 Nunito, sans-serif; text-shadow: 0 2px 10px rgba(0,0,0,0.9); }
+    .c11-row i { position: absolute; left: 0; top: 52px; height: 64px; transform-origin: 0 50%; }
+    .c11-row b { position: absolute; top: 40px; white-space: nowrap; font: 400 96px/1 "League Gothic", sans-serif; }
+    .c11-chip { position: absolute; top: 640px; padding: 14px 28px; font: 400 64px/1 "League Gothic", sans-serif; letter-spacing: 0.04em; text-transform: uppercase; }
+  </style>
+  <div id="root" data-composition-id="c11" data-width="1920" data-height="1080">
+    <div class="plate" id="c11-pl"><img src="assets/plates/mito_fundo.jpg" alt="" style="width:100%;height:100%" /></div>
+    <svg id="c11-dg" viewBox="0 0 1920 1080" data-layout-ignore>
+      <g id="c11-krebs">
+        <circle cx="560" cy="430" r="150" fill="rgba(20,10,4,0.55)" stroke="#F6C445" stroke-width="10" stroke-dasharray="60 22" id="c11-kring" />
+        <text x="560" y="452" text-anchor="middle" font-family="League Gothic" font-size="78" fill="#F7EEDC">KREBS</text>
+      </g>
+      <g id="c11-acs">
+        <g class="c11-ac"><circle cx="120" cy="300" r="14" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" /><circle cx="146" cy="300" r="14" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" /><rect x="100" y="270" width="40" height="16" rx="4" fill="#FF7AA2" /></g>
+        <g class="c11-ac"><circle cx="90" cy="400" r="14" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" /><circle cx="116" cy="400" r="14" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" /><rect x="70" y="370" width="40" height="16" rx="4" fill="#FF7AA2" /></g>
+        <g class="c11-ac"><circle cx="140" cy="500" r="14" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" /><circle cx="166" cy="500" r="14" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" /><rect x="120" y="470" width="40" height="16" rx="4" fill="#FF7AA2" /></g>
+        <g class="c11-ac"><circle cx="100" cy="600" r="14" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" /><circle cx="126" cy="600" r="14" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" /><rect x="80" y="570" width="40" height="16" rx="4" fill="#FF7AA2" /></g>
+      </g>
+      <g id="c11-chain">
+        <rect x="980" y="560" width="560" height="60" fill="#E9C59A" opacity="0.85" />
+        <rect x="980" y="560" width="560" height="60" fill="none" stroke="#7A4A28" stroke-width="4" stroke-dasharray="6 10" />
+        <rect x="1020" y="500" width="90" height="180" rx="22" fill="#6FC3FF" stroke="#0C2236" stroke-width="4" />
+        <rect x="1150" y="510" width="80" height="160" rx="22" fill="#C9A2FF" stroke="#24123A" stroke-width="4" />
+        <rect x="1270" y="500" width="90" height="180" rx="22" fill="#9CC8E8" stroke="#0C2236" stroke-width="4" />
+        <g id="c11-rotor"><circle cx="1460" cy="590" r="56" fill="#8FE3A0" stroke="#0E3318" stroke-width="5" /><path d="M1460 540 L1460 640 M1410 590 L1510 590 M1425 555 L1495 625 M1495 555 L1425 625" stroke="#0E3318" stroke-width="6" /></g>
+        <text x="1260" y="740" text-anchor="middle" font-family="Nunito" font-weight="800" font-size="32" fill="#F7EEDC">cadeia respiratória</text>
+      </g>
+      <g id="c11-bats">
+        <g class="c11-bat"><rect x="760" y="250" width="70" height="38" rx="6" fill="#6FC3FF" stroke="#0C2236" stroke-width="4" /><rect x="830" y="261" width="8" height="16" fill="#0C2236" /></g>
+        <g class="c11-bat"><rect x="760" y="310" width="70" height="38" rx="6" fill="#C9A2FF" stroke="#24123A" stroke-width="4" /><rect x="830" y="321" width="8" height="16" fill="#24123A" /></g>
+        <g class="c11-bat"><rect x="850" y="250" width="70" height="38" rx="6" fill="#6FC3FF" stroke="#0C2236" stroke-width="4" /><rect x="920" y="261" width="8" height="16" fill="#0C2236" /></g>
+        <g class="c11-bat"><rect x="850" y="310" width="70" height="38" rx="6" fill="#C9A2FF" stroke="#24123A" stroke-width="4" /><rect x="920" y="321" width="8" height="16" fill="#24123A" /></g>
+      </g>
+      <g id="c11-o2">
+        <g class="c11-o"><circle cx="1210" cy="250" r="26" fill="#FF6B5A" stroke="#5A1008" stroke-width="4" /><circle cx="1250" cy="250" r="26" fill="#FF6B5A" stroke="#5A1008" stroke-width="4" /></g>
+        <g class="c11-o"><circle cx="1330" cy="200" r="26" fill="#FF6B5A" stroke="#5A1008" stroke-width="4" /><circle cx="1370" cy="200" r="26" fill="#FF6B5A" stroke="#5A1008" stroke-width="4" /></g>
+        <text x="1290" y="320" text-anchor="middle" font-family="League Gothic" font-size="56" fill="#FFB199" id="c11-o2t">O₂</text>
+      </g>
+    </svg>
+    <div class="coin c11-coin" style="left:1640px;top:440px">ATP</div>
+    <div class="coin c11-coin" style="left:1760px;top:540px">ATP</div>
+    <div class="coin c11-coin" style="left:1660px;top:660px">ATP</div>
+    <div class="coin c11-coin" style="left:1790px;top:760px">ATP</div>
+    <div id="c11-sb">
+      <div class="c11-row"><span class="k" style="color:var(--tato)">1 Tato (palmitato)</span><i id="c11-b1" style="width:1100px;background:var(--tato)"></i><b style="left:1120px;color:var(--tato)"><span id="c11-n1">0</span> ATP</b></div>
+      <div class="c11-row"><span class="k" style="color:var(--cool)">1 glicose</span><i id="c11-b2" style="width:311px;background:var(--cool)"></i><b style="left:331px;color:var(--cool)">~<span id="c11-n2">0</span> ATP</b></div>
+    </div>
+    <div class="disp c" id="c11-pr" style="top:200px;font-size:110px">Só com oxigênio · mais devagar</div>
+    <div class="c11-chip" id="c11-ok" style="left:420px;background:#8FE3A0;color:#0E3318">✓ trote longo</div>
+    <div class="c11-chip" id="c11-no" style="left:1060px;background:#FF6B5A;color:#3A0804">✗ sprint</div>
+    <div class="abs" id="c11-mw" style="left:1520px;top:690px;width:320px;height:245px">
+      <!--@CHAR mito c11m "position:absolute;left:0;top:0;width:320px;height:245px"--><svg style="position:absolute;left:0;top:0;width:320px;height:245px" class="char mito" id="c11m-mito" viewBox="0 0 300 230" data-layout-ignore>
+  <g id="c11m-mbody">
+    <ellipse cx="155" cy="214" rx="95" ry="10" fill="rgba(0,0,0,0.28)" />
+    <path d="M38 128 C 36 62, 120 34, 168 42 C 238 54, 278 92, 268 142 C 258 192, 184 204, 132 197 C 72 190, 40 170, 38 128 Z" fill="#E9783A" stroke="#FFC48A" stroke-width="6" />
+    <path d="M70 168 C 84 140, 100 188, 116 160 C 132 132, 148 190, 164 160 C 180 132, 196 186, 212 158 C 224 138, 238 168, 246 152" fill="none" stroke="#B9481E" stroke-width="7" stroke-linecap="round" opacity="0.6" />
+    <ellipse cx="106" cy="132" rx="13" ry="8" fill="#FF9C7A" opacity="0.7" />
+    <ellipse cx="222" cy="132" rx="13" ry="8" fill="#FF9C7A" opacity="0.7" />
+    <g id="c11m-eyes">
+      <ellipse cx="140" cy="104" rx="15" ry="18" fill="#FFF6EA" />
+      <ellipse cx="188" cy="104" rx="15" ry="18" fill="#FFF6EA" />
+      <circle cx="144" cy="107" r="8" fill="#2A1408" />
+      <circle cx="192" cy="107" r="8" fill="#2A1408" />
+      <circle cx="147" cy="103" r="2.6" fill="#FFF" />
+      <circle cx="195" cy="103" r="2.6" fill="#FFF" />
+    </g>
+    <ellipse class="c11m-mouth" cx="164" cy="146" rx="17" ry="3" fill="#3A1408" />
+    <path d="M108 54 C 110 16, 204 12, 208 50 Z" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+    <rect x="96" y="47" width="124" height="11" rx="5" fill="#F6C445" stroke="#9C6A0C" stroke-width="4" />
+  </g>
+</svg><!--@/CHAR-->
+    </div>
+  </div>
+  <script>
+    /*@T*/const T = {"c11a":[0.3,9.27,"Os acetil-CoA entram no ciclo de Krebs. As baterias vão para a cadeia respiratória, onde finalmente entra o oxigênio que Tamu respira."],"c11b":[9.62,14.261,"Resultado: cento e seis ATP de um único Tato! Uma glicose rende uns trinta.",[0.19,0.99,1,0.64,0.56,0.98,0.87,0.57,0.13,0.17,0.99,1,1,1,0.88,0.37,0.37,0.55,0.44,0.39,0.49,0.53,0.56,0.82,1,0.77,0.79,0.48,0.19,0.75,0.81,0.65,0.51,0.53,0.52,1,0.91,0.83,0.87,0.64,0.5,1,0.88,0.28,0.03,0.1,0.99,0.96,0.51,0.08,0.03,0.81,0.97,0.8,0.48,0.45,0.71,0.87,0.85,0.83,0.81,0.89,0.92,0.87,0.89,0.79,0.21,0.13,0.46,0.62,0.08,0.03,0.13,0.91,0.97,0.86,0.75,0.48,0.09,0.02,0.17,0.23,0.27,0.16,0.05,0.11,0.13,0.12,0.09,0.06,0.14,0.59,0.87,1,0.75,0.46,0.68,0.86,0.92,0.25,0.05,0.43,1,1,1,0.7,0.54,0.73,0.85,0.64,0.53,0.75,0.87,0.79,0.77,0.81,0.72,0.49,0.66,0.74,0.78,0.49,0.44,0.21,0.02,0.14,0.62,0.55,0.72,0.53,0.45,0.3,0.09,0.11,0.21,0.26,0.16,0.13,0.05,0]],"c11c":[15.011,22.242,"Mas tem um preço: a gordura só queima com oxigênio, e mais devagar. Perfeita para um trote longo. Péssima para um sprint."]}; const D = 22.942;/*@T-end*/
+    const tl = gsap.timeline({ paused: true });
+    const { K, E, IN, OUT, POP, CAM, LIPS, BLINK, BOB, COUNT } = KIT.make(tl, T);
+    gsap.set(["#c11-krebs", "#c11-acs", "#c11-chain", "#c11-bats", "#c11-o2", ".c11-coin", "#c11-sb", "#c11-pr", ".c11-chip", "#c11-mw"], { opacity: 0 });
+    CAM("#c11-pl", 0, D, { scale: 1.15 }, { scale: 1.05 });
+    gsap.set(["#c11-b1", "#c11-b2"], { scaleX: 0, transformOrigin: "0 50%" });
+    // Krebs: os acetil-CoA entram
+    const tk = K("c11a", "Krebs");
+    tl.set("#c11-acs", { opacity: 1 }, 0.3);
+    gsap.utils.toArray(".c11-ac").forEach((g, i) => {
+      tl.fromTo(g, { opacity: 0, x: -120 }, { opacity: 1, x: 0, duration: 0.4, ease: "power3.out", immediateRender: false }, 0.3 + i * 0.12);
+      tl.to(g, { x: 440 - (i % 2) * 20, y: 430 - [300, 400, 500, 600][i], scale: 0.4, opacity: 0, transformOrigin: "50% 50%", duration: 0.7, ease: "power2.in" }, tk + 0.2 + i * 0.25);
+    });
+    POP("#c11-krebs", 0.5);
+    tl.fromTo("#c11-kring", { rotation: 0 }, { rotation: 300, svgOrigin: "560 430", duration: D - tk, ease: "none", immediateRender: false }, tk);
+    // as baterias vão para a cadeia respiratória
+    const tb = K("c11a", "baterias");
+    tl.set("#c11-bats", { opacity: 1 }, tb - 0.3);
+    gsap.utils.toArray(".c11-bat").forEach((b, i) => {
+      tl.fromTo(b, { opacity: 0, scale: 0.3, transformOrigin: "50% 50%" }, { opacity: 1, scale: 1, duration: 0.3, ease: "back.out(2)", immediateRender: false }, tb - 0.3 + i * 0.1);
+      tl.to(b, { x: 300 + i * 40, y: 280, opacity: 0, duration: 0.8, ease: "power2.in" }, K("c11a", "cadeia") + 0.2 + i * 0.12);
+    });
+    tl.fromTo("#c11-chain", { opacity: 0, y: 40 }, { opacity: 1, y: 0, duration: 0.5, ease: "power3.out", immediateRender: false }, K("c11a", "cadeia") - 0.2);
+    tl.fromTo("#c11-rotor", { rotation: 0 }, { rotation: 720, svgOrigin: "1460 590", duration: D - K("c11a", "cadeia"), ease: "none", immediateRender: false }, K("c11a", "cadeia"));
+    // o oxigênio entra; ATP sai
+    const to = K("c11a", "oxigênio");
+    tl.set("#c11-o2", { opacity: 1 }, to - 0.3);
+    gsap.utils.toArray(".c11-o").forEach((o, i) => tl.fromTo(o, { opacity: 0, y: -160 }, { opacity: 1, y: 250, duration: 1.0, ease: "power2.in", immediateRender: false }, to - 0.3 + i * 0.25));
+    tl.to(".c11-o", { opacity: 0, duration: 0.2 }, to + 1.0);
+    gsap.utils.toArray(".c11-coin").forEach((c, i) => POP(c, to + 0.8 + i * 0.15));
+    // o placar: 106 contra 30
+    const tm = T.c11b[0] - 0.3;
+    tl.to(["#c11-krebs", "#c11-chain", "#c11-o2", ".c11-coin"], { opacity: 0.15, duration: 0.4 }, tm);
+    tl.fromTo("#c11-mw", { opacity: 0, x: 120 }, { opacity: 1, x: 0, duration: 0.45, ease: "power3.out", immediateRender: false }, tm);
+    BOB("#c11m-mbody", D, 5, 2.2, 2);
+    LIPS(".c11m-mouth", ["c11b"], 3, 22, D);
+    BLINK("#c11m-eyes", [tm + 1.5, tm + 4.1, tm + 9.0]);
+    IN("#c11-sb", K("c11b", "cento") - 0.4, 0.3);
+    tl.fromTo("#c11-b1", { scaleX: 0 }, { scaleX: 1, duration: 1.2, ease: "power3.out", immediateRender: false }, K("c11b", "cento") - 0.2);
+    COUNT("#c11-n1", K("c11b", "cento") - 0.2, 1.2, 0, 106);
+    tl.fromTo("#c11-b2", { scaleX: 0 }, { scaleX: 1, duration: 0.8, ease: "power3.out", immediateRender: false }, K("c11b", "glicose") - 0.2);
+    COUNT("#c11-n2", K("c11b", "glicose") - 0.2, 0.8, 0, 30);
+    // o preço
+    const tp = T.c11c[0];
+    OUT("#c11-sb", K("c11c", "preço") + 0.2, 0.25);
+    IN("#c11-pr", K("c11c", "oxigênio") - 0.4, 0.35);
+    POP("#c11-ok", K("c11c", "trote") - 0.15);
+    POP("#c11-no", K("c11c", "sprint") - 0.15);
+    window.__timelines["c11"] = tl;
+  </script>
+</template>
