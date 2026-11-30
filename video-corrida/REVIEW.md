@@ -36,6 +36,7 @@ Vídeo de 5min31s, 1920×1080, 30 fps, narrado em pt-BR com personagens, para a 
   - Vozes: locais (Kokoro), com tratamento de EQ, compressão, eco leve na narradora e mudança de tom para Tamu (−2 semitons) e Tato (+3).
   - Ambiências e efeitos: Epidemic Sound (via Higgsfield).
   - Mixagem: a trilha fica cerca de 10 dB abaixo das vozes, com ducking.
+- Loudness do arquivo de entrega: -16,0 LUFS (normalizado após a renderização; vídeo reencodado em CRF 21, cerca de 94 MB).
 - A sincronia labial de Mito e Tato segue o envelope de volume de cada fala, não os fonemas.
 
 ## Arquivos que não vão para o repositório
